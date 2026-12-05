@@ -26,7 +26,7 @@ shaft_hole_measure=5;
 groove_height=3;
 // only for 1 type round for grooved shaft axis, measured as radius minus groove height in mm
 shaft_hole_tolerance_value=1;
-//according to material and making method can change this measure was made for make sure that your dick sit tightly on shaft
+//according to material and making method can change this measure was made for make sure that your disc sit tightly on shaft
 hollow_hole=true;//if you no need for hollow hole for shaft place falce, then thickness of cover will be same as wall_circle_thickness 
 fn_set=150;//go up there for make more round circle shapes, for 12 bit encoder 150 looks good
 module star(num, radii) 
