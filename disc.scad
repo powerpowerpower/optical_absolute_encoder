@@ -144,7 +144,7 @@ else {
 }
 }
 
-//Written by Kifa Paras Kommari Jan 2021 celestia@waifu.club
+//Written by Kifa Jan 2021 
 //P.S. I have no luck with making
 //primitives from polygones
 //
